@@ -1,0 +1,5 @@
+if (window.trustedTypes && !window.trustedTypes.defaultPolicy) {
+  window.trustedTypes.createPolicy('default', {
+    createScriptURL: (url) => url,
+  });
+}
